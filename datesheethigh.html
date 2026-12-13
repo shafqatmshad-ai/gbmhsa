@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Date Sheet</title>
+
+<style>
+
+/* BODY */
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#2c3e50;
+    position:fixed;
+    top:0;
+    left:0;
+    overflow:auto;
+    padding-top:20px;
+    box-shadow:2px 0 10px rgba(0,0,0,0.2);
+}
+
+/* SIDEBAR TITLE */
+
+.sidebar h2{
+    color:white;
+    text-align:center;
+    margin-bottom:30px;
+    font-size:24px;
+}
+
+/* SIDEBAR LINKS */
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    font-size:17px;
+    transition:0.3s;
+    border-left:4px solid transparent;
+}
+
+.sidebar a:hover{
+    background:#4facfe;
+    border-left:4px solid white;
+    padding-left:25px;
+}
+
+/* MAIN CONTENT */
+
+.main-content{
+    margin-left:220px;
+    width:calc(100% - 220px);
+    padding:15px;
+    box-sizing:border-box;
+    overflow-x:auto;
+}
+
+/* CONTAINER */
+
+.container{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* HEADINGS */
+
+h1{
+    text-align:center;
+    color:#2c3e50;
+    font-size:28px;
+}
+
+h2{
+    text-align:center;
+    color:#4facfe;
+    margin-bottom:20px;
+    font-size:22px;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:fixed;
+    font-size:12px;
+    background:white;
+}
+
+/* TABLE HEAD + DATA */
+
+th, td{
+    border:1px solid #ccc;
+    padding:6px;
+    text-align:center;
+    word-wrap:break-word;
+}
+
+/* TABLE HEAD */
+
+th{
+    background:#2c3e50;
+    color:white;
+}
+
+/* ROW COLOR */
+
+tr:nth-child(even){
+    background:#f9f9f9;
+}
+
+tr:hover{
+    background:#eef7ff;
+}
+
+/* NOTE */
+
+.note{
+    margin-top:20px;
+    background:#f4f4f4;
+    padding:15px;
+    border-radius:8px;
+    line-height:2;
+    font-size:16px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.sidebar{
+    width:100%;
+    height:auto;
+    position:relative;
+}
+
+.main-content{
+    margin-left:0;
+    width:100%;
+    padding:10px;
+}
+
+table{
+    font-size:10px;
+}
+
+th, td{
+    padding:4px;
+}
+
+}/* PRINT BUTTON */
+
+.print-btn{
+    background:#4facfe;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    margin-bottom:20px;
+}
+
+.print-btn:hover{
+    background:#2196f3;
+}
+
+/* PRINT SETTING */
+
+@media print{
+
+    .sidebar{
+        display:none;
+    }
+
+    .print-btn{
+        display:none;
+    }
+
+    .main-content{
+        margin-left:0;
+        width:100%;
+        padding:0;
+    }
+
+    body{
+        background:white;
+    }
+
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h2>School Portal</h2>
+
+<a href="login.html">🔐 Login</a>
+<a href="index.html">🏠 Home</a>
+<a href="index(4).html">ℹ About</a>
+<a href="staff.html">👨‍🏫 Our Staff</a>
+<a href="index(3).html">📞 Contact</a>
+<a href="index9.html">📝 Registration</a>
+<a href="index(2).html">⬇ Download</a>
+<a href="date-sheet.html">📅 Date Sheet</a>
+<a href="gallery.html">🖼 Gallery</a>
+<a href="datesheethigh.html">📅 datesheet high</a>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+<div class="container">
+
+<h1>Government Boys High School Awera Bagh</h1>
+
+<h2>Date Sheet Mid Term Examination 2026-27</h2>
+
+<div class="table-box">
+
+<table>
+
+<tr>
+<th>Class</th>
+<th>14-12-2026</th>
+<th>15-12-2026</th>
+<th>16-12-2026</th>
+<th>17-12-2026</th>
+<th>21-12-2026</th>
+<th>22-12-2026</th>
+<th>23-12-2026</th>
+<th>24-12-2026</th>
+
+</tr>
+
+
+
+<tr>
+<td>10th</td>
+<td>chy/G MATH</td>
+<td>FehmulQuran</td>
+<td>bio/civics</td>
+<td>Urdu</td>
+<td>pak study</td>
+<td>phy/g.science</td>
+
+<td>English</td><td>Math/Isl E</td>
+</tr>
+<tr>
+<td>9th</td>
+<td>English</td>
+<td>bio/PEd</td>
+<td>FehmulQuran</td>
+<td>Islamiat</td>
+<td>Math/G.Math</td>
+<td>chy/Isl E</td>
+<td>phy/g.science</td>
+<td>Urdu</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="note">
+
+<p>⭐ All morning shift papers will start at 10:30 AM.</p>
+
+<p>⭐ Students must reach the examination hall 30 minutes before the paper.</p>
+
+</div>
+<!-- PRINT BUTTON -->
+
+<button class="print-btn" onclick="printDateSheet()">
+🖨 Print Date Sheet
+</button><script>
+
+function printDateSheet(){
+
+    window.print();
+
+}
+
+</script>
+</div>
+
+</div>
+
+</body>
+</html>
